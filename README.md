@@ -119,6 +119,15 @@ services:
 
 For development, set PHP_OPCACHE_REVALIDATE to "0", the default value "2" is somewhat of a tradeoff.
 
+# RETIRED VERSIONS
+
+Versions PHP no longer patches are moved into `archived/`, where the docker-update
+script does not pick them up, and are no longer built. Their last published tag
+stays on Docker Hub but gets no further updates.
+
+* 8.1: retired October 2026, as PHP 8.1 did not get the fix for CVE-2026-109618
+  and CVE-2026-109619 (PHP 8.2.35 / 8.3.36 / 8.4.27 / 8.5.12).
+
 # HOW TO UPDATE OR ADD NEW VERSION
 
 Create a new folder in the same naming scheme (php85 f.e.)
