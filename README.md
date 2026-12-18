@@ -32,7 +32,6 @@ Enabled default PHP extensions:
 * mysqli 
 * simplexml 
 * sockets 
-* xmlrpc 
 * opcache 
 * mysql 
 * ldap
